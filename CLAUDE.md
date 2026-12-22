@@ -18,7 +18,7 @@ TZ=UTC pytest                                             # suíte em outro fuso
 python -m loja [caminho/para/pedidos.json]                # padrão: dados/pedidos.json
 ```
 
-`requirements.txt` só tem ferramentas de desenvolvimento; o pacote `loja` usa apenas a biblioteca padrão (Python >= 3.10).
+O pacote `loja` usa apenas a biblioteca padrão (Python >= 3.10). Em `requirements.txt`, `pytest` e `ruff` são ferramentas de desenvolvimento, e `tzdata` fornece a base de fusos do `zoneinfo` onde o sistema não tem uma (Windows, Linux mínimos). O `Dockerfile` não instala o `requirements.txt`.
 
 ## Domínio
 
